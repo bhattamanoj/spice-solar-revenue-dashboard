@@ -1,0 +1,11 @@
+streamlit
+pandas
+matplotlib
+scikit-learn
+shap
+joblib
+numpy
+sentence-transformers
+transformers
+torch
+torchvision
